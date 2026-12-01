@@ -412,6 +412,8 @@
 新天地,ko,신텐치,stop_name,779ec950-89ea-455e-b1e5-68bd38c5f08c,
 新天地,zh-cn,新天地,stop_name,779ec950-89ea-455e-b1e5-68bd38c5f08c,
 新天地,zh-tw,新天地,stop_name,779ec950-89ea-455e-b1e5-68bd38c5f08c,
+八丁堀11,ja,八丁堀11,stop_name,bef951a0-923d-499c-a40f-8a8b72dcc2d9,
+八丁堀11,ja-Hrkt,はっちょうぼり,stop_name,bef951a0-923d-499c-a40f-8a8b72dcc2d9,
 幟町,ja,幟町,stop_name,47d37803-0c06-43a1-aa06-81af56d517b1,
 幟町,ja-Hrkt,のぼりまち,stop_name,47d37803-0c06-43a1-aa06-81af56d517b1,
 幟町,en,Noboricho,stop_name,47d37803-0c06-43a1-aa06-81af56d517b1,

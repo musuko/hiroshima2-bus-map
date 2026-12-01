@@ -240,6 +240,8 @@ f28050ef-c8c2-479b-9497-7a44c73521f2,6209603@HiroshimaArea,,3,,（海田コミ�
 a28ad42d-3f6a-4c4b-9025-99b9e483999f,6209704@HiroshimaArea,,3,,海田コミュニティ循環南ルート左回り,海田郵便局前@HiroshimaArea
 612c1a3e-30fd-4d60-a82b-31a6f8bc0d88,@HiroshimaArea,,1,,,さいわい保育所前@HiroshimaArea
 a81bce3d-0b5c-49cb-b70a-f5945ad8a589,6209802@HiroshimaArea,,3,,広島方面,さいわい保育所前@HiroshimaArea
+59210f76-04dc-42cc-8337-caf183d1aa78,7504401@HiroshimaArea,,3,,向洋・中野方面,大州中学校前@HiroshimaArea
+5ed544fd-3496-4564-a74c-70f9182a4060,7504402@HiroshimaArea,,3,,八丁堀方面,大州中学校前@HiroshimaArea
 453d4e4b-3f59-4dd1-bcfc-b098d31f4c86,6002101@HiroshimaArea,,3,,各方面,広大東口@HiroshimaArea
 d1ef6728-18b1-4433-9645-1fc6d071d6fe,@HiroshimaArea,,1,,,海田市駅@HiroshimaArea
 a712cbda-c806-4464-ab4c-3d04a1945cd0,6210001@HiroshimaArea,,3,,畑賀方面，フジグラン安芸方面,海田市駅@HiroshimaArea
@@ -1309,6 +1311,8 @@ acd6c73e-70ac-47b7-ba1a-0ab098886245,6290802@HiroshimaArea,,3,,本郷駅方面,�
 d3fe7606-6df0-4e17-a875-8eaf89e0cb45,6290902@HiroshimaArea,,3,,本郷駅方面,才崎東@HiroshimaArea
 e0b81aff-d388-4b5d-80ba-a1fb36dcaef9,6291001@HiroshimaArea,,3,,（あやめヶ丘経由）三原駅方面,才崎西@HiroshimaArea
 89de916e-53f8-42f8-8f84-0742d6eb9d28,6291002@HiroshimaArea,,3,,本郷駅方面,才崎西@HiroshimaArea
+e40896b2-31a3-4965-b26b-f77f53313d49,6294901@HiroshimaArea,,3,,竹ノ橋方面,西野三丁目@HiroshimaArea
+b2bd5f9b-089b-4d22-9c23-86e545a35d05,6294902@HiroshimaArea,,3,,西野・三原駅方面,西野三丁目@HiroshimaArea
 edaef9a8-ecc6-4a40-b117-d4334ddc8c83,6295002@HiroshimaArea,,3,,三原駅方面,駅西口@HiroshimaArea
 f0e4759a-220d-498a-bec7-4b85a3c987d0,6295101@HiroshimaArea,,3,,県立大学方面,本町@HiroshimaArea
 856e82cd-09be-4b40-bc5e-cd8f2f7ac006,6295102@HiroshimaArea,,3,,三原駅方面,本町@HiroshimaArea
@@ -1334,8 +1338,6 @@ ab2b8b68-a351-4665-a999-f83cca40db79,6295901@HiroshimaArea,,3,,県立大学方�
 5de33aec-db63-4d74-9b75-301152b7c175,6295906@HiroshimaArea,,3,,県立大学方面，（西宮経由）三原駅方面,西野@HiroshimaArea
 faa2fe82-6c09-4dd6-bf06-f3b6d5659624,6296001@HiroshimaArea,,3,,小西北住宅方面,紅梅@HiroshimaArea
 8fa6b028-61fe-4a2f-9012-ea95738b8702,6296002@HiroshimaArea,,3,,西野・三原駅方面,紅梅@HiroshimaArea
-db73bcf8-0fa7-4ddd-9f4f-a53ce6aa9f52,6296003@HiroshimaArea,,3,,竹ノ橋方面,紅梅@HiroshimaArea
-a7a4dbcf-fb43-42aa-9167-8850158bb7f5,6296004@HiroshimaArea,,3,,西野・三原駅方面,紅梅@HiroshimaArea
 b8b624a6-f5ea-4d5e-9673-deb532b64b85,6296101@HiroshimaArea,,3,,小西北住宅方面,小西公民館前@HiroshimaArea
 d2a79775-accb-458a-be84-a4d0173db99a,6296102@HiroshimaArea,,3,,三原駅方面,小西公民館前@HiroshimaArea
 7343a38a-228e-406f-9236-4dc3e7f90900,6296202@HiroshimaArea,,3,,三原駅方面,小西北住宅前@HiroshimaArea

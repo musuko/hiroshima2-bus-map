@@ -215,6 +215,7 @@ a6213869-676a-4582-95d4-a3576323c627,5143002@HiroshimaArea,,3,,横川方面,観�
 e4216bd7-05d1-4208-be9b-2ed848749f20,5154006@HiroshimaArea,,3,5,広島駅・八丁堀・広島バスセンター方面,西広島駅・己斐@HiroshimaArea
 fac8cad6-da26-4d96-b537-6f90081f67b2,5154004@HiroshimaArea,,3,4,52・53号西方面、25号井口、14号高須台方面,西広島駅・己斐@HiroshimaArea
 1d8f3e02-bc92-4267-a885-05ee015775e3,5154001@HiroshimaArea,,3,1,急行市役所、25号広島駅、11・17号八丁堀方面、10号大学病院・旭町,西広島駅・己斐@HiroshimaArea
+c77f7621-1ed3-4b5c-a48c-c2df3bbf5c3b,@HiroshimaArea,,3,,,西広島駅・己斐@HiroshimaArea
 45104e13-bc26-46ed-bf07-00e81843822d,5155001@HiroshimaArea,,3,1,広島方面,己斐本町二丁目@HiroshimaArea
 7119afe8-1d60-4cf5-ae52-60d9efe963bf,5155002@HiroshimaArea,,3,2,井口車庫方面,己斐本町二丁目@HiroshimaArea
 0ad08717-2f00-4c8f-863e-8a80be8e2e4b,5158001@HiroshimaArea,,3,1,1番のりば 大学病院方面,竹屋町@HiroshimaArea
@@ -285,7 +286,7 @@ dc0b51ca-f090-4380-8c83-22ac626dc54a,0518002@HiroshimaArea,,3,,向洋方面,西�
 74331539-fd8e-4b3d-9e0b-e62d91e8160b,0519001@HiroshimaArea,,3,,八丁堀方面,広島バス大州車庫前@HiroshimaArea
 ce0e805d-fb30-4138-92d1-10f370535866,0520002@HiroshimaArea,,3,,向洋方面,大州四丁目@HiroshimaArea
 a161c2dd-8920-4fbb-a843-279db3557d9b,0520001@HiroshimaArea,,3,,八丁堀方面,大州四丁目@HiroshimaArea
-1583fb53-8516-4058-b63f-7fc7889bb617,0521002@HiroshimaArea,,3,,向洋・熊野・中野方面,新大州橋@HiroshimaArea
+1583fb53-8516-4058-b63f-7fc7889bb617,0521002@HiroshimaArea,,3,,向洋・中野方面,新大州橋@HiroshimaArea
 eef0fa2f-5788-42e6-9033-3dfceeda7053,0521001@HiroshimaArea,,3,,八丁堀方面,新大州橋@HiroshimaArea
 497435ed-a44f-4272-b1e3-448f7876d891,0522002@HiroshimaArea,,3,,向洋方面,向洋駅前（マツダ本社前）@HiroshimaArea
 e7b21675-7141-4ce1-9e99-b00eef133588,0522001@HiroshimaArea,,3,,八丁堀方面,向洋駅前（マツダ本社前）@HiroshimaArea
@@ -634,3 +635,5 @@ c59dbe92-2f2e-43e5-86fc-008593f32234,7504100@HiroshimaArea,,3,,向洋方面,エ�
 c574464e-224d-45b2-ab4c-fadb65378f28,@HiroshimaArea,,1,,,エディオンピースウイング広島@HiroshimaArea
 b808d019-f8db-4cd6-87d2-33feb7550f82,7504200@HiroshimaArea,,3,,広島駅方面,広島港湾振興事務所@HiroshimaArea
 0702e5f1-ec52-46fb-accd-dfef1308d349,7504201@HiroshimaArea,,3,,降り場,広島港湾振興事務所@HiroshimaArea
+078bdcd2-d494-4119-a116-e50cc11e7960,@HiroshimaArea,,3,,向洋・中野方面,大州中学校前@HiroshimaArea
+84108a1d-8688-4f50-9a09-29affe358927,@HiroshimaArea,,3,,八丁堀方面,大州中学校前@HiroshimaArea
