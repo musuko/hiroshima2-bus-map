@@ -635,5 +635,5 @@ c59dbe92-2f2e-43e5-86fc-008593f32234,7504100@HiroshimaArea,,3,,向洋方面,エ�
 c574464e-224d-45b2-ab4c-fadb65378f28,@HiroshimaArea,,1,,,エディオンピースウイング広島@HiroshimaArea
 b808d019-f8db-4cd6-87d2-33feb7550f82,7504200@HiroshimaArea,,3,,広島駅方面,広島港湾振興事務所@HiroshimaArea
 0702e5f1-ec52-46fb-accd-dfef1308d349,7504201@HiroshimaArea,,3,,降り場,広島港湾振興事務所@HiroshimaArea
-078bdcd2-d494-4119-a116-e50cc11e7960,@HiroshimaArea,,3,,向洋・中野方面,大州中学校前@HiroshimaArea
-84108a1d-8688-4f50-9a09-29affe358927,@HiroshimaArea,,3,,八丁堀方面,大州中学校前@HiroshimaArea
+078bdcd2-d494-4119-a116-e50cc11e7960,7504401@HiroshimaArea,,3,,向洋・中野方面,大州中学校前@HiroshimaArea
+84108a1d-8688-4f50-9a09-29affe358927,7504402@HiroshimaArea,,3,,八丁堀方面,大州中学校前@HiroshimaArea
