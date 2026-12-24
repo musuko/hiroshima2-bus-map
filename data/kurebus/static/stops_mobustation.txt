@@ -28,7 +28,7 @@ bad3da9a-3c4f-4d74-9910-d0434046af86,2539002@HiroshimaArea,,3,,苗代方面,仲�
 ed27c3b8-a111-4c4b-a743-08dee70c7bd9,2544001@HiroshimaArea,,3,,呉駅方面,西畑@HiroshimaArea
 ff1d851f-1a3b-4bc0-a7a5-c952dd02e3f4,2544003@HiroshimaArea,,3,,平原方面,西畑@HiroshimaArea
 e807b369-b3d7-4a26-9d48-7d80fe1dcb42,2548001@HiroshimaArea,,3,,呉駅方面,阿賀駅前@HiroshimaArea
-563489cd-580b-41d0-8631-f9198e05f1b0,2548003@HiroshimaArea,,3,,音戸方面　ロータリー,阿賀駅前@HiroshimaArea
+563489cd-580b-41d0-8631-f9198e05f1b0,2548003@HiroshimaArea,,2,,音戸方面　ロータリー,阿賀駅前@HiroshimaArea
 0eb58053-68fe-4849-914b-0d3018de43bd,@HiroshimaArea,,1,,,阿賀駅前@HiroshimaArea
 8e357809-1800-4b95-8973-0cfa08132ed2,2551002@HiroshimaArea,,3,,広方面,先小倉@HiroshimaArea
 ea872d25-2656-44a2-9377-8c6f833f1f72,2552001@HiroshimaArea,,3,,呉駅方面,広市民センター@HiroshimaArea
@@ -44,14 +44,14 @@ aca16c80-7e07-44a2-87a4-11e67d4ddceb,2554001@HiroshimaArea,,3,,呉駅方面,広�
 50896620-8efb-49da-85e1-cd23588aa81b,2554002@HiroshimaArea,,3,,仁方方面,広駅前@HiroshimaArea
 138ed92e-cf73-4e91-9398-38164f8c9e6d,2555001@HiroshimaArea,,3,,呉駅方面,東のりば@HiroshimaArea
 48abcf81-c0dd-47dc-b9f2-78b83ca53e25,2555002@HiroshimaArea,,3,,仁方方面,東のりば@HiroshimaArea
-c5b2076a-af2d-4383-8e87-423c12a860c5,2555003@HiroshimaArea,,1,,白石白岳交叉点循環線（右回り）,東のりば@HiroshimaArea
+c5b2076a-af2d-4383-8e87-423c12a860c5,2555003@HiroshimaArea,,3,,白石白岳交叉点循環線（右回り）,東のりば@HiroshimaArea
 6492a9c4-748a-4db1-aa15-63cadbc92473,@HiroshimaArea,,1,,,呉駅前@HiroshimaArea
 05f8ed36-642d-4c0d-8df0-573534722020,@HiroshimaArea,,1,,,呉駅前@HiroshimaArea
-2ab469c8-043a-4453-9c87-6cddbb27a665,0544002@HiroshimaArea,,3,2,2番のりば 3・4号宮原方面 31号辰川方面,呉駅前@HiroshimaArea
+2ab469c8-043a-4453-9c87-6cddbb27a665,0544002@HiroshimaArea,,2,2,2番のりば 3・4号宮原方面 31号辰川方面,呉駅前@HiroshimaArea
 43d023f2-703b-455d-9f3b-d4a9d729ce94,8000601@HiroshimaArea,,3,,呉駅方面,眼鏡橋@HiroshimaArea
 8073b108-9b76-47ea-b75f-f13bc1b37f1e,8000602@HiroshimaArea,,3,,警固屋方面,眼鏡橋@HiroshimaArea
 9deb963d-2eaf-4bec-a09f-ca80b8ce250c,8000701@HiroshimaArea,,3,,呉駅方面,教育隊前@HiroshimaArea
-ad0a94a4-74d5-4b37-8310-bff529169277,8001901@HiroshimaArea,,3,,呉駅・倉橋島方面,鍋桟橋@HiroshimaArea
+ad0a94a4-74d5-4b37-8310-bff529169277,8001901@HiroshimaArea,,2,,呉駅・倉橋島方面,鍋桟橋@HiroshimaArea
 1e56861d-69a5-4591-90ae-fd5106394fbf,@HiroshimaArea,,1,,,鍋桟橋@HiroshimaArea
 f91c5acd-b99f-404a-bc60-a47e75662a06,8002001@HiroshimaArea,,3,,呉駅方面,呉信警固屋支店前@HiroshimaArea
 d3fff490-1bb1-471b-a90c-27a747df928d,8002002@HiroshimaArea,,3,,倉橋島方面,呉信警固屋支店前@HiroshimaArea
@@ -238,7 +238,7 @@ c5f66039-35c8-4802-8ba7-0ec487a87cec,8014601@HiroshimaArea,,3,,呉駅方面,本�
 a17936e7-949d-4481-8447-006d86882bb0,8015602@HiroshimaArea,,3,,広方面,阿賀海岸通@HiroshimaArea
 7f45cf09-29b7-4967-9cff-5aff7efc1510,8015603@HiroshimaArea,,3,,呉駅・冠崎方面,阿賀海岸通@HiroshimaArea
 9960475b-1a50-43a0-abcc-649d1547961c,8016002@HiroshimaArea,,3,,広方面,広大橋@HiroshimaArea
-2e118e17-7d7e-4602-b883-cd702550f459,8016101@HiroshimaArea,,3,,おりば,新広駅@HiroshimaArea
+2e118e17-7d7e-4602-b883-cd702550f459,8016101@HiroshimaArea,,1,,おりば,新広駅@HiroshimaArea
 9c6ca834-1be1-4c90-ba7e-202904ebc15c,8016102@HiroshimaArea,,3,,郷原・長浜方面,新広駅@HiroshimaArea
 fbecdfad-e810-4991-9e0a-e9542eb6f6e0,8016301@HiroshimaArea,,3,,呉駅方面,二級橋@HiroshimaArea
 74dca31a-6235-42e2-8f92-60bf4e610017,8016302@HiroshimaArea,,3,,広方面,二級橋@HiroshimaArea
@@ -313,7 +313,7 @@ ef1b0d2a-2639-4fb2-b9aa-3c72401c46f1,8021902@HiroshimaArea,,3,,東小坪方面,�
 0d4a8da1-bef8-48d5-a5e6-67579dd24028,8022002@HiroshimaArea,,3,,東小坪方面,こつぼふれあい広場@HiroshimaArea
 177d5d1c-f8f2-4ff5-8f3f-11248f698be9,8022101@HiroshimaArea,,3,,呉駅方面,小坪@HiroshimaArea
 0c1cb26d-0053-47e2-903e-dc6dbf25a942,8022102@HiroshimaArea,,3,,東小坪方面,小坪@HiroshimaArea
-7aa16ffd-ed9e-4718-8fba-911188ff362a,8022201@HiroshimaArea,,3,,呉駅方面,東小坪@HiroshimaArea
+7aa16ffd-ed9e-4718-8fba-911188ff362a,8022201@HiroshimaArea,,2,,呉駅方面,東小坪@HiroshimaArea
 9dd42661-8390-432e-8fdc-449829481c7e,@HiroshimaArea,,1,,,東小坪@HiroshimaArea
 3023d4cb-8a00-47d8-9358-c26d6276aa5c,8023002@HiroshimaArea,,3,,郷原方面,大新開@HiroshimaArea
 098405fe-87d9-4170-857d-0095ec013a20,8023102@HiroshimaArea,,3,,郷原方面,広商店街@HiroshimaArea
@@ -352,7 +352,7 @@ e0e97730-f64e-4076-bb96-5d2015b735e7,8035701@HiroshimaArea,,3,,呉駅方面,神�
 e835ca18-7092-4e16-9f28-981fd103ff25,8035702@HiroshimaArea,,3,,神山峠方面,神山@HiroshimaArea
 05ecc72b-74ce-4f14-a4b3-a1372f1a4a46,@HiroshimaArea,,1,,,神山峠@HiroshimaArea
 32c56237-ee51-4bad-bf5b-74a650995786,8035802@HiroshimaArea,,3,,本通・呉駅方面,神山峠@HiroshimaArea
-59e81701-123b-4cc3-b7f5-03c45b0da4b8,8035803@HiroshimaArea,,3,,北原方面,神山峠@HiroshimaArea
+59e81701-123b-4cc3-b7f5-03c45b0da4b8,8035803@HiroshimaArea,,2,,北原方面,神山峠@HiroshimaArea
 f6656389-9fa1-4c53-a695-2dbe01679d99,8035804@HiroshimaArea,,3,,苗代方面,神山峠@HiroshimaArea
 9bcc902f-2571-45be-9ee2-51382983d905,8035901@HiroshimaArea,,3,,本通・呉駅方面,平原水源池前@HiroshimaArea
 09ec3b69-7436-45f8-821b-69f9d5dec1b0,8035902@HiroshimaArea,,3,,苗代方面,平原水源池前@HiroshimaArea
@@ -446,7 +446,7 @@ c5d3f771-e68c-48d1-9dcd-b4e73728d4de,8921101@HiroshimaArea,,3,,中国労災病�
 7bd5cc35-b217-40bd-adbb-aaae6a77c962,8925001@HiroshimaArea,,3,,広駅方面1回目（病院内）,中国労災病院@HiroshimaArea
 9b3f5483-7c3e-448e-8c08-d2ed63e1fa1d,8925002@HiroshimaArea,,3,,虹村方面,中国労災病院@HiroshimaArea
 ab1a6794-22a2-4e62-b8b1-3bee3695cb21,8925003@HiroshimaArea,,3,,広駅方面2回目,中国労災病院@HiroshimaArea
-70a96cef-a91e-461f-8f74-290488afccd9,8925101@HiroshimaArea,,3,,,広小学校前@HiroshimaArea
+70a96cef-a91e-461f-8f74-290488afccd9,8925101@HiroshimaArea,,1,,,広小学校前@HiroshimaArea
 064fca72-7ea8-4709-88ec-486037a5c8d7,8925102@HiroshimaArea,,3,,右回り,広小学校前@HiroshimaArea
 61c1dcb1-a739-4a78-afe2-a99b2220d82f,8925201@HiroshimaArea,,3,,左回り,杭本@HiroshimaArea
 51d9fe54-ec8e-4f1a-b95c-82d35697734f,8925202@HiroshimaArea,,3,,右回り,杭本@HiroshimaArea
